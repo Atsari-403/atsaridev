@@ -1,14 +1,35 @@
-import { useState } from 'react'
-import './App.css'
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Services from "./components/Services";
+import Portfolio from "./components/Portfolio";
+import Pricing from "./components/Pricing";
+import Testimonials from "./components/Testimonials";
+import CTA from "./components/CTA";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
+import FloatingButtons from "./components/FloatingButtons";
+import { useEffect } from "react";
 
-function App() {
-  const [count, setCount] = useState(0)
+export default function App() {
+  useEffect(() => {
+    const savedTheme = localStorage.getItem("atsari-theme");
+    if (savedTheme === "dark") {
+      document.documentElement.classList.add("dark");
+    }
+  }, []);
 
   return (
-    <div>
-      <h1 className='bg-blue-200'>Hello, Vite + React!</h1>
+    <div className="font-[var(--font-sans)] text-gray-500 bg-white antialiased selection:bg-indigo-100 selection:text-indigo-900 dark:bg-[#0f0f14] dark:text-[#a1a1aa]">
+      <FloatingButtons />
+      <Navbar />
+      <Hero />
+      <Services />
+      <Portfolio />
+      <Pricing />
+      <Testimonials />
+      <CTA />
+      <Contact />
+      <Footer />
     </div>
-  )
+  );
 }
-
-export default App
