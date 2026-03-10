@@ -24,7 +24,7 @@ export default function CTA() {
 
   return (
     <section className="py-20 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-r from-indigo-600 to-violet-600 -z-10" />
+      <div className="absolute inset-0 bg-linear-to-r from-indigo-600 to-violet-600 -z-10" />
       {/* subtle grain overlay */}
       <div
         className="absolute inset-0 opacity-[0.03] -z-10"

@@ -130,7 +130,7 @@ function InlineCarousel({ images }) {
 
   if (images.length === 1) {
     return (
-      <div className="w-full aspect-[16/9] overflow-hidden rounded-t-xl bg-gray-100 dark:bg-zinc-800">
+      <div className="w-full aspect-video overflow-hidden rounded-t-xl bg-gray-100 dark:bg-zinc-800">
         <img
           src={images[0]}
           alt="screenshot"
@@ -155,7 +155,7 @@ function InlineCarousel({ images }) {
   return (
     <div
       ref={measuredRef}
-      className="relative w-full aspect-[16/9] overflow-hidden rounded-t-xl bg-gray-100 dark:bg-zinc-800"
+      className="relative w-full aspect-video overflow-hidden rounded-t-xl bg-gray-100 dark:bg-zinc-800"
     >
       <motion.div
         className="flex h-full cursor-grab active:cursor-grabbing"
@@ -238,7 +238,7 @@ function ProjectCard({ project }) {
         >
           {project.badge}
         </Badge>
-        <h3 className="font-[var(--font-display)] text-sm font-semibold text-gray-900 dark:text-zinc-100 tracking-tight">
+        <h3 className="text-sm font-semibold text-gray-900 dark:text-zinc-100 tracking-tight">
           {project.title}
         </h3>
         <p className="text-xs text-gray-400 dark:text-zinc-500 leading-relaxed">
@@ -277,7 +277,7 @@ export default function Portfolio() {
           ref={(el) => (refs.current[0] = el)}
           className="mb-12 opacity-0 translate-y-6 transition-all duration-700 ease-out"
         >
-          <h2 className="font-[var(--font-display)] text-2xl md:text-3xl font-semibold text-gray-900 dark:text-zinc-50 tracking-tight mb-3">
+          <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 dark:text-zinc-50 tracking-tight mb-3">
             Proyek Terbaru Kami
           </h2>
           <p className="text-sm md:text-base text-gray-500 dark:text-zinc-400">

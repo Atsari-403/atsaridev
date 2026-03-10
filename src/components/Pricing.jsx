@@ -140,7 +140,7 @@ export default function Pricing() {
                         key={j}
                         className="flex items-start gap-2.5 text-sm text-indigo-100"
                       >
-                        <Check className="w-4 h-4 text-white mt-0.5 flex-shrink-0" />
+                        <Check className="w-4 h-4 text-white mt-0.5 shrink-0" />
                         {f}
                       </li>
                     ))}
@@ -149,11 +149,11 @@ export default function Pricing() {
               ) : (
                 <Card className="bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-xl shadow-sm">
                   <CardContent className="p-8">
-                    <h3 className="font-[var(--font-display)] text-lg font-semibold text-gray-900 dark:text-zinc-100 tracking-tight mb-1">
+                    <h3 className="text-lg font-semibold text-gray-900 dark:text-zinc-100 tracking-tight mb-1">
                       {plan.name}
                     </h3>
                     <p className="text-xs text-gray-400 mb-5">{plan.sub}</p>
-                    <p className="text-2xl font-[var(--font-display)] font-semibold text-gray-900 dark:text-zinc-100 mb-1">
+                    <p className="text-2xl font-semibold text-gray-900 dark:text-zinc-100 mb-1">
                       {plan.price}
                     </p>
                     <p className="text-[11px] text-gray-400 mb-6">
@@ -180,7 +180,7 @@ export default function Pricing() {
                           key={j}
                           className="flex items-start gap-2.5 text-sm text-gray-500 dark:text-zinc-400"
                         >
-                          <Check className="w-4 h-4 text-indigo-500 mt-0.5 flex-shrink-0" />
+                          <Check className="w-4 h-4 text-indigo-500 mt-0.5 shrink-0" />
                           {f}
                         </li>
                       ))}

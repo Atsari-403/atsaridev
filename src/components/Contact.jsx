@@ -18,7 +18,7 @@ const contacts = [
     note: "Respon cepat, siap konsultasi",
     badgeClass:
       "bg-green-50 text-green-600 border-green-100 dark:bg-green-950/30 dark:text-green-400 dark:border-green-800/30",
-    badgeLabel: "Chat Sekarang →",
+    badgeLabel: "Chat Sekarang",
   },
   {
     href: "mailto:afiqatsari@gmail.com",
@@ -34,7 +34,7 @@ const contacts = [
     note: "Untuk brief & detail proyek",
     badgeClass:
       "bg-indigo-50 text-indigo-600 border-indigo-100 dark:bg-indigo-950/30 dark:text-indigo-400 dark:border-indigo-800/30",
-    badgeLabel: "Kirim Email →",
+    badgeLabel: "Kirim Email",
   },
   {
     href: null,
@@ -49,7 +49,7 @@ const contacts = [
     note: "Tersedia secara remote",
     badgeClass:
       "bg-violet-50 text-violet-600 border-violet-100 dark:bg-violet-950/30 dark:text-violet-400 dark:border-violet-800/30",
-    badgeLabel: "Remote Friendly ✓",
+    badgeLabel: "Remote Friendly",
   },
 ];
 
@@ -80,7 +80,7 @@ export default function Contact() {
           ref={(el) => (refs.current[0] = el)}
           className="text-center mb-12 opacity-0 translate-y-6 transition-all duration-700 ease-out"
         >
-          <h2 className="font-[var(--font-display)] text-2xl md:text-3xl font-semibold text-gray-900 dark:text-zinc-50 tracking-tight mb-3">
+          <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 dark:text-zinc-50 tracking-tight mb-3">
             Hubungi Kami
           </h2>
           <p className="text-sm text-gray-500 dark:text-zinc-400 max-w-xl mx-auto">
@@ -106,7 +106,7 @@ export default function Contact() {
                     <c.Icon className={`w-6 h-6 ${c.iconColor}`} />
                   </div>
                   <div>
-                    <h4 className="font-[var(--font-display)] text-base font-semibold text-gray-900 dark:text-zinc-100 mb-1">
+                    <h4 className="text-base font-semibold text-gray-900 dark:text-zinc-100 mb-1">
                       {c.title}
                     </h4>
                     <p className="text-sm text-gray-500 dark:text-zinc-400">

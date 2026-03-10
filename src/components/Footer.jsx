@@ -39,7 +39,7 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <a
               href="#"
-              className="font-[var(--font-display)] font-semibold text-xl text-gray-900 dark:text-zinc-50 tracking-tight mb-4 block"
+              className="font-semibold text-xl text-gray-900 dark:text-zinc-50 tracking-tight mb-4 block"
             >
               atsari.dev
             </a>
